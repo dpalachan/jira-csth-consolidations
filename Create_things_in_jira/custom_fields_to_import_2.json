@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Ημερομηνία Ανάθεσης Εναέρια",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:textsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Εναέρια",
+      "CSTH: Blank project edit/view issue screen": "Εναέρια"
+    }
+  },
+  {
+    "name": "Τιμολόγηση Χωμ.",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:exactnumber",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "Τιμολόγηση Δικ.",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:exactnumber",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "Τιμολόγηση Ενα.",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:exactnumber",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "SES B",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:textsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "SES Γ",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:textsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "Αριθμός Λογαριασμού",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:labelsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Τιμολόγηση",
+      "CSTH: Blank project edit/view issue screen": "Τιμολόγηση"
+    }
+  },
+  {
+    "name": "Περιοχή",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Field tab",
+      "CSTH: Blank project edit/view issue screen": "Field tab"
+    }
+  },
+  {
+    "name": "Εργολάβος Χωμ.",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Χωματουργικά",
+      "CSTH: Blank project edit/view issue screen": "Χωματουργικά"
+    }
+  },
+  {
+    "name": "Εργολάβος Δικ.",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Δικτυακά",
+      "CSTH: Blank project edit/view issue screen": "Δικτυακά"
+    }
+  },
+  {
+    "name": "Εργολάβος Εναέρια",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Εναέρια",
+      "CSTH: Blank project edit/view issue screen": "Εναέρια"
+    }
+  },
+  {
+    "name": "Εργολάβος FTTH",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "FTTH",
+      "CSTH: Blank project edit/view issue screen": "FTTH"
+    }
+  },
+  {
+    "name": "Τύπος εργασίας",
+    "description": "Custom field",
+    "type": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+    "searcher": "com.atlassian.jira.plugin.system.customfieldtypes:multiselectsearcher",
+    "create_context": true,
+    "project_keys": [
+      "CSTH"
+    ],
+    "screen_tabs": {
+      "CSTH: Blank project create issue screen": "Field tab",
+      "CSTH: Blank project edit/view issue screen": "Field tab"
+    }
+  }
+]

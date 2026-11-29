@@ -1,0 +1,130 @@
+{
+  "field_mapping": {
+    "ID Εργασίας": {
+      "id": "customfield_10839",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Αριθμός Λογαριασμού": {
+      "id": "customfield_10944",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:labels"
+    },
+    "Γεωγραφικό Πλατος-Μήκος": {
+      "id": "customfield_10691",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "SR ID": {
+      "id": "customfield_10072",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Ημερομηνία Δημιουργίας FSM": {
+      "id": "customfield_10073",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:datetime"
+    },
+    "Όνομα": {
+      "id": "customfield_10074",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Επώνυμο": {
+      "id": "customfield_10075",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Κατάσταση": {
+      "id": "customfield_10076",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:labels"
+    },
+    "Τύπος εργασίας": {
+      "id": "customfield_10982",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:select"
+    },
+    "ΤΤΛΠ": {
+      "id": "customfield_10078",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Ημερομηνία Ολοκλήρωσης": {
+      "id": "customfield_10079",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:datetime"
+    },
+    "Εργολάβος Εναέρια": {
+      "id": "customfield_10980",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect"
+    },
+    "Γεωγραφικό Μήκος": {
+      "id": "customfield_10090",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Γεωγραφικό Πλάτος": {
+      "id": "customfield_10091",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Εργολάβος Χωμ.": {
+      "id": "customfield_10978",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect"
+    },
+    "Εργολάβος Δικ.": {
+      "id": "customfield_10979",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect"
+    },
+    "Εργολάβος FTTH": {
+      "id": "customfield_10981",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect"
+    },
+    "Έγκριση Εργασίας": {
+      "id": "customfield_10080",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:textfield"
+    },
+    "Κατηγορία Αιτήματος": {
+      "id": "customfield_10081",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:labels"
+    },
+    "ΑΚ": {
+      "id": "customfield_10088",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:labels"
+    },
+    "Περιοχή": {
+      "id": "customfield_10977",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:select"
+    },
+    "Ημερομηνία Ανάθεσης Εναέρια": {
+      "id": "customfield_11015",
+      "type": "com.atlassian.jira.plugin.system.customfieldtypes:datetime"
+    }
+  },
+  "categories": {
+    "text": [
+      "ID Εργασίας",
+      "Γεωγραφικό Πλατος-Μήκος",
+      "SR ID",
+      "Όνομα",
+      "Επώνυμο",
+      "ΤΤΛΠ",
+      "Γεωγραφικό Μήκος",
+      "Γεωγραφικό Πλάτος",
+      "Έγκριση Εργασίας"
+    ],
+    "select": [
+      "Τύπος εργασίας",
+      "Περιοχή"
+    ],
+    "multiselect": [
+      "Εργολάβος Εναέρια",
+      "Εργολάβος Χωμ.",
+      "Εργολάβος Δικ.",
+      "Εργολάβος FTTH"
+    ],
+    "labels": [
+      "Αριθμός Λογαριασμού",
+      "Κατάσταση",
+      "Κατηγορία Αιτήματος",
+      "ΑΚ"
+    ],
+    "date": [],
+    "datetime": [
+      "Ημερομηνία Δημιουργίας FSM",
+      "Ημερομηνία Ολοκλήρωσης",
+      "Ημερομηνία Ανάθεσης Εναέρια"
+    ],
+    "unknown": []
+  },
+  "project_key": "CSTH",
+  "domain": "https://consolidations-tevethellas.atlassian.net"
+}

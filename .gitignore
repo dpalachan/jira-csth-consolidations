@@ -1,0 +1,35 @@
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*credentials*.txt
+api_token*
+passwords.txt
+CSTH_credentials.txt
+
+# Data files & generated output
+*.xlsx
+*.xls
+*.zip
+*.docx
+Logs/
+Output/
+Archive/
+All_Issues/
+Before_Jira_Loading*/
+Task_Tracking*/
+build/
+dist/
+__pycache__/
+*.pyc
+*.log
+
+# Python environments
+.venv/
+venv/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
